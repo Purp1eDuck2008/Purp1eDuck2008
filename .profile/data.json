@@ -1,5 +1,5 @@
 {
- "key": "fc130c61",
+ "key": "f678c162",
  "stars": 27,
  "contributions": 82,
  "repos": 12,
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
