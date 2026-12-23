@@ -1,5 +1,5 @@
 {
- "key": "44babba5",
+ "key": "3f2070a6",
  "stars": 28,
  "contributions": 82,
  "repos": 12,
@@ -111,9 +111,13 @@
    {
     "c": 0,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
